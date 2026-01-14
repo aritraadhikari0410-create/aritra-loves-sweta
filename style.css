@@ -1,0 +1,22 @@
+body{
+background:#ffe6f2;
+font-family:Arial;
+text-align:center;
+color:#ff4d88;
+}
+.container{
+margin-top:50px;
+}
+.kitty{
+width:200px;
+}
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:15px 25px;
+background:#ff4d88;
+color:white;
+text-decoration:none;
+border-radius:20px;
+font-size:18px;
+}

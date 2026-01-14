@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Love Game</title>
+<link rel="stylesheet" href="style.css">
+<script>
+let questions=[
+"What's your favorite memory with Aritra?",
+"Do you love Aritra more than chocolate? 😏",
+"What do you love most about him?",
+"Where would you like to go on a date with him?",
+"How tight would you hug Aritra right now?"
+];
+function newQ(){
+document.getElementById("q").innerText=
+questions[Math.floor(Math.random()*questions.length)];
+}
+</script>
+</head>
+<body>
+<div class="container">
+<h2 id="q">Click for a love question 💕</h2>
+<button onclick="newQ()" class="btn">New Question 😽</button>
+</div>
+</body>
+</html>
